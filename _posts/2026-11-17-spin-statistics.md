@@ -493,14 +493,20 @@ The theorem is proved. The understanding is incomplete. This is one of the most 
 
 *Essential reading:*
 
-- *Pauli, "The Connection Between Spin and Statistics" (1940)* *Phys. Rev. 58, 716* *The original proof*
-- *Lüders & Zumino, "Connection Between Spin and Statistics" (1958)* *Phys. Rev. 110, 1450* *The rigorous modern proof*
-- *Duck & Sudarshan, "Toward an understanding of the spin-statistics theorem" (1998)* *Am. J. Phys. 66, 284* *The most accessible discussion*
-- *Streater & Wightman, PCT, Spin and Statistics, and All That (1964)* *The axiomatic QFT treatment*
-- *Wilczek, "Quantum Mechanics of Fractional-Spin Particles" (1982)* *Phys. Rev. Lett. 49, 957* *Anyons*
+*Pauli, "The Connection Between Spin and Statistics" (1940)* *Phys. Rev. 58, 716* *The original proof*
+  
+*Lüders & Zumino, "Connection Between Spin and Statistics" (1958)* *Phys. Rev. 110, 1450* *The rigorous modern proof*
+
+*Duck & Sudarshan, "Toward an understanding of the spin-statistics theorem" (1998)* *Am. J. Phys. 66, 284* *The most accessible discussion*
+
+*Streater & Wightman, PCT, Spin and Statistics, and All That (1964)* *The axiomatic QFT treatment*
+
+*Wilczek, "Quantum Mechanics of Fractional-Spin Particles" (1982)* *Phys. Rev. Lett. 49, 957* *Anyons*
 
 *For the mathematically serious:*
 
-- *Weinberg, The Quantum Theory of Fields, Vol. 1* *Chapter 5 for the definitive treatment*
-- *Feynman, [The Feynman Lectures on Physics, Vol. III, Chapter 4](https://www.feynmanlectures.caltech.edu/III_04.html)* *The original lecture quoted above*
-- *For the free-field quantization details: [David Tong, Quantum Field Theory](https://www.damtp.cam.ac.uk/user/tong/qft.html)*
+*Weinberg, The Quantum Theory of Fields, Vol. 1* *Chapter 5 for the definitive treatment*
+
+*Feynman, [The Feynman Lectures on Physics, Vol. III, Chapter 4](https://www.feynmanlectures.caltech.edu/III_04.html)* *The original lecture quoted above*
+
+*For the free-field quantization details: [David Tong, Quantum Field Theory](https://www.damtp.cam.ac.uk/user/tong/qft.html)*
