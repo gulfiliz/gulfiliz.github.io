@@ -12,7 +12,7 @@ Here is a fact about the universe that is so deep, so strange, and so consequent
 
 Not "it is difficult." Not "it requires a lot of energy."
 
-**Cannot.**
+**Cannot!**
 
 Absolutely forbidden. By the mathematical structure of quantum field theory. This is the **Pauli exclusion principle.**
 
