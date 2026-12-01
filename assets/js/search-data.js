@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-the-spin-statistics-theorem-why-half-the-universe-cannot-share-a-quantum-state",
+        },{id: "post-the-art-of-being-wrong-convincingly-a-field-guide-to-logical-fallacies",
+        
+          title: "The Art of Being Wrong Convincingly — A Field Guide to Logical Fallacies...",
+        
+        description: "From Aristotle&#39;s Sophists to our own intellectual habits: an essay on logical fallacies, ad hominem, and the freedom to be wrong.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/the-art-of-being-wrong-convincingly/";
+          
+        },
+      },{id: "post-the-spin-statistics-theorem-why-half-the-universe-cannot-share-a-quantum-state",
         
           title: "The Spin-Statistics Theorem — Why Half the Universe Cannot Share a Quantum State...",
         
