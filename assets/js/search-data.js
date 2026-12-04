@@ -16,7 +16,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
-        },{id: "post-the-art-of-being-wrong-convincingly-a-field-guide-to-logical-fallacies",
+        },{id: "post-erotapokriseis-xiii",
+        
+          title: "Erotapokriseis XIII",
+        
+        description: "Reader questions, answered.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/erotapokriseis-xiii/";
+          
+        },
+      },{id: "post-the-art-of-being-wrong-convincingly-a-field-guide-to-logical-fallacies",
         
           title: "The Art of Being Wrong Convincingly — A Field Guide to Logical Fallacies...",
         
