@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Erotapokriseis XIII"
-date: 2026-08-21
+date: 2026-12-04
 description: Reader questions, answered. 
 tags: erotapokriseis, 
 ---
