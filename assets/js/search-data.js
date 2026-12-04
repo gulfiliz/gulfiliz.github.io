@@ -60,6 +60,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/theogony-oedipus/";
           
         },
+      },{id: "post-erotapokriseis-xiii",
+        
+          title: "Erotapokriseis XIII",
+        
+        description: "Reader questions, answered.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/erotapokriseis-xiii/";
+          
+        },
       },{id: "post-erotapokriseis-xii",
         
           title: "Erotapokriseis XII",
