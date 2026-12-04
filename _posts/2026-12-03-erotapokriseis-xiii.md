@@ -48,7 +48,7 @@ Martin Eden is Martin Eden because he lived that particular life. Had he lived d
 
 My dear friends, human life is a serious matter. There is such a thing as human dignity, and I wish we exercised a little more restraint before assuming that we know how another person ought to live. Martin lived as he thought, as he believed. I suspect that even if he had known what awaited him, he would have chosen much the same life. I have no desire to correct his existence. Nor do I particularly enjoy dispensing advice to the living.
 
-Would I follow my own advice? Well, there is none to follow! :D If I were born again, I would live much as I have lived. What am I supposed to eliminate from my life retrospectively? Every experience that disappointed me? Every person who turned out to be less than I thought they were? And who exactly would I be after all that editing?
+Would I follow my own advice? Well, there is none to follow! If I were born again, I would live much as I have lived. What am I supposed to eliminate from my life retrospectively? Every experience that disappointed me? Every person who turned out to be less than I thought they were? And who exactly would I be after all that editing?
 
 You cannot outsmart life. You cannot avoid life! You cannot arrange your existence in such a way that disappointment never finds you.
 
@@ -224,13 +224,13 @@ I enjoy Go not merely for the pleasure of winning but for the struggle itself. G
 
 **20) Q:** What is the most intellectually pretentious thing you have ever done? :)
 
-**A:** Calling a blog Q&A series *Erotapokriseis*. And apparently doing it thirteen times. :D
+**A:** Calling a blog Q&A series *Erotapokriseis*. And apparently doing it thirteen times. :) :)
 
 ---
 
 This question came in Turkish.
 
-**21) Q:** Filiz Hanım, biraz magazinsel bir soru olacak ama birinden hoşlandığınızda da bu kadar analitik misiniz? Yoksa o konularda bambaşka biri misiniz? :D
+**21) Q:** Filiz Hanım, biraz magazinsel bir soru olacak ama birinden hoşlandığınızda da bu kadar analitik misiniz? Yoksa o konularda bambaşka biri misiniz? 
 
 **A:** Bilmem, hoşlandıklarıma sormanız lazım!
 
@@ -328,7 +328,7 @@ Yapacak çok işim varken hız sınırının daha yüksek olduğu yoldan değil 
 
 ---
 
-**31) Q:** You mentioned fountain pens, unfinished books, and origami in your imaginary museum in Erotapokriseis XII. If I gave you $100 to spend in a stationery shop and explicitly forbade you from buying anything useful, how much trouble would you be in? :D
+**31) Q:** You mentioned fountain pens, unfinished books, and origami in your imaginary museum in Erotapokriseis XII. If I gave you $100 to spend in a stationery shop and explicitly forbade you from buying anything useful, how much trouble would you be in? 
 
 **A:** But stationery shops sell useful things! Most stationery products were designed and manufactured to serve a particular purpose.
 
@@ -342,7 +342,7 @@ Thank you for the $100, though. You should have sent me somewhere that actually 
 
 And why are you trying to impress me anyway? I generally like people who are not performative and do not seek attention.
 
-Besides, people who are impressed by you without any deliberate effort on your part tend to have a much longer shelf life. A little wisdom for you there. Ahahaha! :D
+Besides, people who are impressed by you without any deliberate effort on your part tend to have a much longer shelf life. A little wisdom for you there. Ahahaha! :) :)
 
 ---
 
@@ -396,7 +396,7 @@ An entire nation is a rather substantial subject to form an opinion about withou
 
 Sometimes English simply cannot accommodate the complexity of what I wish to express. Take swearing, for instance. The F-word occasionally feels terribly inadequate. In Turkish, I can express my dissatisfaction with someone's entire ancestral lineage, past and present, in a remarkably satisfying way. Ahahaha!
 
-Turkish is exceptionally well-equipped in this department. Some expressions are so wonderfully precise that translating them would almost be an act of vandalism. :D
+Turkish is exceptionally well-equipped in this department. Some expressions are so wonderfully precise that translating them would almost be an act of vandalism. :))
 
 Some of my American friends have even adopted a few Turkish expressions in their literal English translations after spending enough time with me. Let me introduce you to some of my favorites:
 
@@ -418,7 +418,7 @@ Some of my American friends have even adopted a few Turkish expressions in their
 
 - **"Don't eat it. Just lie down next to it."** (*Yeme de yanında yat.*) — Something looks or tastes so wonderful that eating it almost seems like a waste. A rather enthusiastic compliment to good food.
 
-As you can see, my contribution to American culture has not been entirely negligible. Ahahaha! :D
+As you can see, my contribution to American culture has not been entirely negligible. Ahahaha! :))
 
 ---
 
@@ -450,7 +450,7 @@ Read the actual papers, if you can. The distance between a scientific result and
 
 **A:** Folks, I still live very much like my grandmother did. I moved to America, but my domestic habits did not!
 
-I take my shoes off when I get home, and absolutely nobody is allowed to wear outdoor shoes inside my house. Some of my closest American friends actually have shoes they wear exclusively in my house. We have found a compromise! :D
+I take my shoes off when I get home, and absolutely nobody is allowed to wear outdoor shoes inside my house. Some of my closest American friends actually have shoes they wear exclusively in my house. We have found a compromise! :)
 
 I make my own yogurt, clean my entire home before the New Year, and never show up empty-handed when visiting someone. I have home slippers for my guests. I feed people even when they insist they are not hungry, and I send them home with more food.
 
@@ -524,8 +524,8 @@ Much love! :)
 
 ---
 
-**41) Q:** What's your guilty pleasure? And please don't tell us it's reading another physics textbook. :D
+**41) Q:** What's your guilty pleasure? And please don't tell us it's reading another physics textbook.
 
-**A:** Fountain pens! I own an entirely unreasonable number of them, and apparently every time I see a beautiful one, I forget how many hands I have. :D
+**A:** Fountain pens! I own an entirely unreasonable number of them, and apparently every time I see a beautiful one, I forget how many hands I have.
 
 ---
