@@ -518,7 +518,7 @@ I was in my third year of an undergraduate philosophy program at Istanbul Univer
 
 I remember my partner once telling me, "Filiz, I really want to understand these philosophy books the way you do, but I can't even get past the first page!"
 
-Ahahaha! I found that so cute, and his honesty made me laugh. I was surprised that he was even trying to read the books I enjoy. Why not just read his own books? An excellent scientist with a STEM background, by the way. :)
+Ahahaha! I found that so cute, and his honesty made me laugh. I was surprised that he was even trying to read the books I enjoy. Why not just read his own books? An accomplished scientist and a C-suite executive, by the way. He was dealing with seemingly impossible problems on a daily basis. Reading a philosophy book would have been a piece of cake for him, but he simply wasn't into philosophy. He tried it for me, and of course, he didn't enjoy it! Ahahaha! :)
 
 But why would I need someone I love to love the same things I do? Having different interests has never made me feel that something was missing.
 
