@@ -256,7 +256,7 @@ This question came in Turkish.
 
 I don't need someone to enjoy what I enjoy, read what I read, or be fascinated by the things that fascinate me. Why would I? They have an entire world of their own, and I would quite like to get to know that world too. :)
 
-What I do need is the freedom to be honest with them, without fear, and for them to have that same freedom with me. I cannot imagine intimacy without it.
+What I do need is the freedom to be honest with them, without fear, and for them to have that same freedom with me. I cannot imagine (any kind of) intimacy without it.
 
 ---
 
@@ -420,6 +420,8 @@ Some of my American friends have even adopted a few Turkish expressions in their
 
 As you can see, my contribution to American culture has not been entirely negligible. Ahahaha! :))
 
+P.S.: I grew up in a curse free home. 
+
 ---
 
 **36) Q:** As someone working in quantum computing, what do you wish the average American knew about the field before reading another headline about it?
@@ -514,11 +516,11 @@ Much love to you and your child!
 
 I was in my third year of an undergraduate philosophy program at Istanbul University when I had to leave because I had received my green card and needed to enter the United States. So I really enjoy reading philosophy books.
 
-And, I remember my partner once telling me, "Filiz, I really want to understand these philosophy books the way you do, but I can't even get past the first page!"
+I remember my partner once telling me, "Filiz, I really want to understand these philosophy books the way you do, but I can't even get past the first page!"
 
-Ahahaha! My partner had a STEM background and was an excellent scientist.
+Ahahaha! I found that so cute, and his honesty made me laugh. I was surprised that he was even trying to read the books I enjoy. Why not just read his own books? An excellent scientist with a STEM background, by the way. :)
 
-But why would I need someone I love to love the same things I do? I never felt that something was missing simply because we had different interests.
+But why would I need someone I love to love the same things I do? Having different interests has never made me feel that something was missing.
 
 Much love! :)
 
