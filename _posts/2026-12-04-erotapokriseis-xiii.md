@@ -114,7 +114,7 @@ This question came in Turkish.
 
 **9) Q:** Entelektüel olarak hayranlık duyduğun ama birlikte beş dakika geçirmek istemeyeceğin biri var mı? Peki tam tersi?
 
-**A:** Hem ilk soruya hem de tersine cevap olsun: Baudrillard.
+**A:** Hem ilk soruya hem de tersine cevap olsun: Baudrillard! :))
 
 ---
 
